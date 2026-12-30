@@ -1,0 +1,368 @@
+<resources>
+    <string name="app_name">PureTone</string>
+
+    <!-- Navigation & common -->
+    <string name="nav_songs">곡</string>
+    <string name="nav_albums">앨범</string>
+    <string name="nav_artists">아티스트</string>
+    <string name="nav_playlists">목록</string>
+    <string name="action_search">검색</string>
+    <string name="action_quick_probe">오디오 드라이버 자동 측정 및 최적화</string>
+    <string name="action_excluded_folders">제외 폴더</string>
+    <string name="action_settings">설정</string>
+    <string name="action_back">뒤로</string>
+    <string name="action_close">닫기</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_create">만들기</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_more">더보기</string>
+    <string name="action_exclude">제외</string>
+    <string name="action_shuffle_play">셔플 재생</string>
+    <string name="action_new_playlist">새 플레이리스트</string>
+    <string name="action_add_to_playlist">플레이리스트에 추가</string>
+    <string name="action_play_pause">재생 / 일시정지</string>
+    <string name="action_play">재생</string>
+    <string name="action_pause">일시정지</string>
+    <string name="action_previous">이전 곡</string>
+    <string name="action_next">다음 곡</string>
+    <string name="action_repeat_shuffle">반복 / 셔플</string>
+    <string name="action_sleep_timer">취침 타이머</string>
+    <string name="action_audio_path">오디오 신호 경로</string>
+    <string name="action_output_device">출력 장치 전환</string>
+    <string name="action_queue">대기열</string>
+    <string name="action_lyrics">가사</string>
+    <string name="action_back_to_cover">커버로 돌아가기</string>
+    <string name="action_allow_permission">권한 허용하기</string>
+
+    <!-- Library metadata fallbacks -->
+    <string name="unknown_title">알 수 없는 곡</string>
+    <string name="unknown_artist">알 수 없는 아티스트</string>
+    <string name="unknown_album">알 수 없는 앨범</string>
+    <string name="search_hint">곡 · 아티스트 · 앨범 검색</string>
+    <string name="artist_stats">앨범 %1$d개 · 곡 %2$d개</string>
+    <string name="playlist_track_count">%1$d곡</string>
+    <string name="empty_songs_scanning">음악 파일을 스캔하고 있습니다…</string>
+    <string name="empty_songs_none">표시할 곡이 없습니다.\n위에서 아래로 당겨 새로고침하거나 제외 폴더·최소 길이 필터를 확인해 보세요.</string>
+    <string name="empty_playlists">플레이리스트가 없습니다.\n+ 버튼으로 새로 만들어 보세요.</string>
+    <string name="create_playlist_title">새 플레이리스트</string>
+    <string name="playlist_name_label">이름</string>
+    <string name="playlist_add_empty">먼저 플레이리스트를 만들어 주세요.</string>
+    <string name="permission_title">오디오 파일 접근 권한이 필요합니다</string>
+    <string name="permission_body">기기에 저장된 FLAC · MP3 · WAV 음악과 임베디드 가사를 불러오기 위해 오디오 파일 읽기 권한을 허용해 주세요.</string>
+
+    <!-- Banners -->
+    <string name="banner_added_to_playlist">플레이리스트에 곡을 추가했습니다.</string>
+    <string name="banner_lyrics_cache_cleared">가사 캐시를 비웠습니다.</string>
+    <string name="banner_probe_applied">기기 드라이버 측정 완료: 최적 오디오 설정을 적용했습니다.</string>
+    <string name="banner_probe_done">기기 오디오 드라이버 측정을 완료했습니다.</string>
+    <string name="banner_no_non_music_folders">자동 제외할 통화녹음·알림 폴더가 감지되지 않았습니다.</string>
+    <string name="banner_excluded_non_music_count">%1$d개의 비음악 폴더를 제외했습니다.</string>
+    <string name="banner_rescan_started">라이브러리를 다시 스캔합니다.</string>
+
+    <!-- Audio routing mode -->
+    <string name="routing_auto_label">자동 (장치별 맞춤)</string>
+    <string name="routing_auto_desc">USB DAC · 블루투스 · 스피커 연결을 감지해 아래 규칙에 따라 최적 출력 엔진으로 자동 전환합니다.</string>
+    <string name="routing_manual_label">수동 고정</string>
+    <string name="routing_manual_desc">연결된 장치와 관계없이 항상 직접 선택한 하나의 출력 엔진만 사용합니다.</string>
+
+    <!-- Audio backends -->
+    <string name="backend_float_label">32-bit Float PCM (고정밀 표준)</string>
+    <string name="backend_float_short">32-bit Float</string>
+    <string name="backend_float_desc">내장 스피커, 블루투스(LDAC/aptX), 일반 유선에서 가장 안정적이며 다이나믹 레인지 손실 없이 출력합니다.</string>
+    <string name="backend_bp_label">Android 14+ Bit-Perfect (공식)</string>
+    <string name="backend_bp_short">OS Bit-Perfect</string>
+    <string name="backend_bp_desc">Android 14 이상에서 HAL이 지원하는 경우 리샘플링(SRC) 없이 USB DAC로 원본 샘플레이트를 직접 보냅니다.</string>
+    <string name="backend_usb_excl_label">USB DAC 독점 다이렉트 (UAC)</string>
+    <string name="backend_usb_excl_short">USB Exclusive</string>
+    <string name="backend_usb_excl_desc">Android 믹서와 제조사 HAL을 완전히 우회해 USB DAC를 직접 점유합니다. 재생 중에는 다른 앱 알림·소리가 차단될 수 있습니다.</string>
+    <string name="backend_direct_label">Direct PCM (고해상도 직결)</string>
+    <string name="backend_direct_short">Direct PCM</string>
+    <string name="backend_direct_desc">지원 기기에서 시스템 믹서 효과를 우회해 24/32-bit PCM 경로로 직접 연결합니다.</string>
+    <string name="backend_offload_label">Gapless Audio Offload (저전력)</string>
+    <string name="backend_offload_short">Offload</string>
+    <string name="backend_offload_desc">지원 코덱 디코딩을 DSP 칩에 위임해 배터리를 절약합니다. 실시간 EQ·특수 효과는 제한될 수 있습니다.</string>
+
+    <!-- Route types -->
+    <string name="route_usb_dac">USB DAC</string>
+    <string name="route_bluetooth">블루투스</string>
+    <string name="route_wired">유선 헤드폰</string>
+    <string name="route_speaker">내장 스피커</string>
+    <string name="device_wired_default">유선 이어폰/헤드폰</string>
+    <string name="device_bt_default">블루투스 오디오</string>
+    <string name="device_usb_default">USB Audio DAC</string>
+    <string name="device_speaker_default">내장 스피커</string>
+    <string name="device_earpiece">수화기</string>
+    <string name="device_bt_sco">블루투스 SCO</string>
+    <string name="device_usb_device">USB 오디오 장치</string>
+    <string name="device_usb_headset">USB 헤드셋/DAC</string>
+    <string name="device_usb_accessory">USB 액세서리</string>
+    <string name="device_hdmi">HDMI</string>
+    <string name="device_le_headset">LE Audio 헤드셋</string>
+    <string name="device_le_speaker">LE Audio 스피커</string>
+    <string name="device_other">기타 출력 (%1$d)</string>
+
+    <!-- Audio capability prober -->
+    <string name="probe_bp_pre14">미지원 (Android 14 미만 — USB 독점 UAC 드라이버 사용 권장)</string>
+    <string name="probe_bp_no_usb">API 지원됨 (USB DAC 연결 시 실시간 검증 가능)</string>
+    <string name="probe_bp_verified">지원 확인됨 (연결된 USB DAC에서 Bit-Perfect 경로 활성 가능)</string>
+    <string name="probe_bp_blocked">제조사 HAL 제한 감지 (USB 독점 UAC 드라이버로 우회 권장)</string>
+    <string name="probe_reason_usb_bp">USB DAC: Android 14+ 공식 Bit-Perfect API가 열려 있어 안정적인 원본 출력으로 설정합니다.</string>
+    <string name="probe_reason_usb_excl">USB DAC: OS Bit-Perfect가 미지원/제한되어 있으므로 libusbdac 독점 UAC 드라이버로 자동 우회합니다.</string>
+    <string name="probe_reason_usb_float">USB DAC: USB 호스트 미지원 기기이므로 32-bit Float PCM을 사용합니다.</string>
+    <string name="probe_reason_bt">블루투스: 지연과 호환성 문제가 없는 32-bit Float PCM 고정밀 표준 출력을 권장합니다.</string>
+    <string name="probe_reason_wired_direct">유선/내장: Direct PCM 직결 경로가 감지되어 시스템 믹서·OEM 효과를 우회하도록 Direct PCM으로 설정합니다.</string>
+    <string name="probe_reason_wired_float">유선/내장: 시스템 믹서 환경에 맞춘 32-bit Float PCM을 권장합니다.</string>
+    <string name="probe_reason_oem_bypass_on">OEM EQ 우회: Direct 경로 및 Spatializer 차단을 켜서 Dolby/Dirac/OReality 음색 왜곡을 방지합니다.</string>
+    <string name="probe_reason_oem_bypass_partial">OEM EQ 우회: 공간음향(Spatializer) 차단은 활성화되나, 완전한 HAL 우회는 Direct PCM 또는 USB DAC에서 지원됩니다.</string>
+    <string name="probe_oem_bypass_direct_and_spatial">지원 (Direct PCM + 공간음향 차단)</string>
+    <string name="probe_oem_bypass_direct">지원 (Direct PCM 직결 경로)</string>
+    <string name="probe_oem_bypass_usb_only">USB DAC 연결 시 지원 (Bit-Perfect / UAC 독점)</string>
+    <string name="probe_oem_bypass_partial">부분 지원 (공간음향 차단 · 시스템 믹서 경유)</string>
+    <string name="probe_result_oem_bypass">• OEM EQ / 음향효과 우회 직결: %1$s</string>
+    <string name="setting_bypass_oem_title">OEM 이퀄라이저 · 음향 최적화 우회 (다이렉트)</string>
+    <string name="setting_bypass_oem_desc">Dolby · OReality · Spatializer 및 시스템 EQ 세션 연결을 차단해 원음에 가까운 직결 출력을 유지합니다.</string>
+    <string name="signal_stage_dsp">5. OEM EQ · DSP 우회</string>
+    <string name="signal_dsp_bypass_on">활성 — Spatializer 및 시스템 EQ 세션 우회 중</string>
+    <string name="signal_dsp_bypass_off">꺼짐 — 시스템/제조사 음향 효과 허용</string>
+    <string name="probe_reason_ffmpeg">디코더: FFmpeg 소프트웨어 디코더를 우선 활성화해 OS MediaCodec 제약을 우회합니다.</string>
+
+    <!-- Background styles -->
+    <string name="bg_fluid_label">유동 앨범아트 메쉬</string>
+    <string name="bg_fluid_desc">앨범아트 대표색이 뒤에서 부드럽게 흐르며 움직이는 유동 배경입니다.</string>
+    <string name="bg_static_label">정적 블러 배경</string>
+    <string name="bg_static_desc">애니메이션 없이 앨범아트 색상을 차분하게 고정해 배터리를 아낍니다.</string>
+    <string name="bg_dark_label">다크 단색</string>
+    <string name="bg_dark_desc">깔끔한 짙은 차콜 배경으로 앨범아트와 가사에만 집중할 수 있습니다.</string>
+    <string name="bg_oled_label">OLED 리얼 블랙</string>
+    <string name="bg_oled_desc">완전한 순수 검정(#000000) 배경을 사용해 야간 눈부심과 소비전력을 줄입니다.</string>
+
+    <!-- Monochrome cover modes -->
+    <string name="mono_charcoal_label">딥 차콜 고정 (권장)</string>
+    <string name="mono_charcoal_desc">흰색·검정 단색 커버에서도 칙칙한 회색으로 번지지 않도록 깊은 어두운 톤으로 보정해 흰 글씨 가독성을 지킵니다.</string>
+    <string name="mono_auto_light_label">자동 라이트 반전</string>
+    <string name="mono_auto_light_desc">순백색에 가까운 밝은 커버가 나오면 깨끗한 화이트 배경과 짙은 검정 글씨로 자동 전환합니다.</string>
+    <string name="mono_oled_label">OLED 블랙 폴백</string>
+    <string name="mono_oled_desc">단색·무채색 커버가 감지되면 즉시 순수 블랙 배경으로 전환합니다.</string>
+
+    <!-- Cover art styles -->
+    <string name="cover_rounded_label">라운드 커버</string>
+    <string name="cover_rounded_desc">모서리가 부드럽게 둥근 현대적인 정사각 앨범아트입니다.</string>
+    <string name="cover_jewel_label">CD 주얼 케이스</string>
+    <string name="cover_jewel_desc">투명 CD 케이스의 측면 스파인과 유광 하이라이트 질감을 입혀 레트로 감성을 살립니다.</string>
+    <string name="cover_vinyl_label">바이닐 LP 디스크</string>
+    <string name="cover_vinyl_desc">회전하는 검은 LP 판 위로 앨범아트가 라벨처럼 올라간 디자인입니다.</string>
+
+    <!-- Lyrics alignment & sources -->
+    <string name="align_start_label">좌측 정렬</string>
+    <string name="align_start_desc">시선 이동이 자연스럽고 안정적인 좌측 정렬입니다.</string>
+    <string name="align_center_label">가운데 정렬</string>
+    <string name="align_center_desc">대칭 구도를 선호하는 경우 가사를 화면 중앙에 맞춰 배치합니다.</string>
+    <string name="lyrics_src_embedded">임베디드 태그</string>
+    <string name="lyrics_src_sidecar">로컬 .lrc 파일</string>
+    <string name="lyrics_src_cache">LRCLIB (캐시)</string>
+    <string name="lyrics_src_online">LRCLIB 온라인</string>
+    <string name="lyrics_src_manual">수동 선택</string>
+    <string name="lyrics_src_none">가사 없음</string>
+
+    <!-- Now Playing UI -->
+    <string name="player_nothing_playing">재생 중인 곡이 없습니다</string>
+    <string name="player_go_back">돌아가기</string>
+    <string name="player_inline_no_lyrics">가사 없음 · 탭하여 검색</string>
+    <string name="player_lyrics_loading">가사를 불러오는 중…</string>
+    <string name="player_lyrics_not_found">임베디드 · 온라인 가사를 찾지 못했습니다</string>
+    <string name="player_lyrics_search_btn">LRCLIB에서 직접 검색</string>
+    <string name="player_sync_label">싱크</string>
+    <string name="player_queue_header">재생 대기열 (%1$d곡)</string>
+    <string name="player_more_lyrics_source">가사 소스 (%1$s)</string>
+    <string name="player_more_search_lrclib">LRCLIB에서 가사 직접 검색</string>
+    <string name="player_more_signal_path">오디오 신호 경로 · 드라이버 정보</string>
+    <string name="player_more_open_settings">플레이어 · 가사 · 오디오 설정 열기</string>
+    <string name="player_tab_lyrics">가사</string>
+    <string name="player_tab_queue">대기열</string>
+    <string name="signal_title">실시간 오디오 신호 경로</string>
+    <string name="signal_stage_source">1. 원본 파일</string>
+    <string name="signal_stage_source_analyzing">분석 중…</string>
+    <string name="signal_stage_decoder">2. 디코더</string>
+    <string name="signal_decoder_ffmpeg">FFmpeg 소프트웨어 직접 디코딩 (OS MediaCodec 우회)</string>
+    <string name="signal_decoder_system">Android 내장 MediaCodec</string>
+    <string name="signal_stage_engine">3. 출력 엔진</string>
+    <string name="signal_stage_device">4. 출력 장치</string>
+    <string name="signal_open_settings">오디오 드라이버 측정 및 출력 설정 열기</string>
+    <string name="sleep_timer_title">취침 타이머</string>
+    <string name="sleep_timer_minutes">%1$d분 후 재생 정지</string>
+    <string name="sleep_timer_cancel">타이머 해제</string>
+    <string name="lrclib_dialog_title">LRCLIB 가사 검색</string>
+    <string name="lrclib_query_label">곡명 또는 아티스트</string>
+    <string name="lrclib_searching">검색 중…</string>
+    <string name="lrclib_no_results">검색 결과가 없습니다.</string>
+    <string name="lrclib_synced">싱크 가사</string>
+    <string name="lrclib_plain">일반 가사</string>
+
+    <!-- Settings categories -->
+    <string name="settings_cat_audio_title">오디오 출력 &amp; 드라이버</string>
+    <string name="settings_cat_audio_summary">%1$s · %2$s · FFmpeg %3$s</string>
+    <string name="settings_cat_appearance_title">재생 화면 &amp; 배경 디자인</string>
+    <string name="settings_cat_appearance_summary">%1$s · %2$s · %3$s</string>
+    <string name="settings_cat_lyrics_title">가사 &amp; LRCLIB 연동</string>
+    <string name="settings_cat_lyrics_summary">%1$dpt · %2$s · LRCLIB %3$s</string>
+    <string name="settings_cat_library_title">라이브러리 &amp; 제외 폴더</string>
+    <string name="settings_cat_library_summary">%1$d개 제외 · 최소 %2$d초</string>
+    <string name="state_on">켜짐</string>
+    <string name="state_off">꺼짐</string>
+    <string name="state_supported">지원</string>
+    <string name="state_unsupported">미지원</string>
+    <string name="state_ready">준비됨</string>
+    <string name="state_not_found">미감지</string>
+    <string name="state_excluded">제외됨</string>
+    <string name="state_shown">표시됨</string>
+
+    <!-- Audio settings -->
+    <string name="probe_card_title">오디오 드라이버 자동 측정 &amp; 최적화</string>
+    <string name="probe_card_status">현재 연결: %1$s (%2$s) · 적용 중: %3$s</string>
+    <string name="probe_card_desc">기기의 Android HAL · Bit-Perfect · Direct PCM · Offload · USB UAC 지원 여부를 소리 없이 측정하고 최적 설정을 자동으로 켜줍니다.</string>
+    <string name="probe_btn_apply">측정 후 자동 적용</string>
+    <string name="probe_btn_only">측정만</string>
+    <string name="probe_result_header">측정 결과 · %1$s (%2$s)</string>
+    <string name="probe_result_hal">• HAL 기본 샘플레이트: %1$d Hz (버퍼 %2$d frames)</string>
+    <string name="probe_result_bp">• Android 14+ Bit-Perfect: %1$s</string>
+    <string name="probe_result_direct">• Direct PCM 24-bit / Float: %1$s / %2$s</string>
+    <string name="probe_result_offload">• Offload 저전력 재생: %1$s</string>
+    <string name="probe_result_uac">• USB 독점 UAC 드라이버(libusbdac): %1$s (감지됨 %2$d개)</string>
+    <string name="probe_result_ffmpeg">• FFmpeg 소프트웨어 디코더: %1$s</string>
+    <string name="probe_result_reasons_title">추천 적용 근거</string>
+
+    <string name="setting_routing_mode">출력 라우팅 모드</string>
+    <string name="setting_usb_backend">USB DAC 연결 시 엔진</string>
+    <string name="setting_bt_backend">블루투스 연결 시 엔진</string>
+    <string name="setting_wired_backend">유선 3.5mm / 내장 스피커 엔진</string>
+    <string name="setting_manual_backend">고정 출력 엔진 선택</string>
+    <string name="setting_ffmpeg_title">FFmpeg 소프트웨어 디코더 우선 사용</string>
+    <string name="setting_ffmpeg_desc">안드로이드 내장 MediaCodec을 우회해 FLAC · ALAC · WAV · OPUS · APE 등을 원본 비트 정밀도 그대로 직접 디코딩합니다.</string>
+    <string name="setting_float_title">32-bit Float PCM 고정밀 출력</string>
+    <string name="setting_float_desc">AudioTrack으로 32비트 부동소수점 오디오를 전달해 볼륨/믹싱 과정에서 양자화 잡음을 최소화합니다.</string>
+    <string name="setting_gapless_title">갭리스(Gapless) 연속 재생</string>
+    <string name="setting_gapless_desc">라이브 앨범이나 이어지는 트랙 사이의 미세한 무음 구간을 없앱니다.</string>
+    <string name="setting_usb_log_title">USB DAC 독점 드라이버 진단 로그</string>
+    <string name="setting_usb_log_desc">libusbdac 연결 상태, UAC 디스크립터 파싱 결과, 폴백 사유를 실시간으로 확인합니다.</string>
+    <string name="usb_log_empty">아직 기록된 USB DAC 이벤트가 없습니다. USB DAC를 연결하거나 \'USB DAC 독점 다이렉트\' 모드를 켜면 로그가 표시됩니다.</string>
+
+    <!-- Appearance settings -->
+    <string name="setting_app_font">앱 글꼴</string>
+    <string name="setting_haptics_title">버튼 진동 (햅틱 피드백)</string>
+    <string name="setting_haptics_desc">재생 버튼, 탭, 슬라이더, 목록 조작 시 깔끔한 진동 피드백을 전달합니다.</string>
+    <string name="font_gyeol_flex_label">Gyeol Flex (내장 기본값)</string>
+    <string name="font_gyeol_flex_desc">내장된 오픈소스 Gyeol Flex 가변 폰트를 모든 화면과 굵기에 기본 적용합니다.</string>
+    <string name="font_system_label">안드로이드 기본 폰트</string>
+    <string name="font_system_desc">안드로이드 프레임워크 기본 Typeface를 사용합니다.</string>
+    <string name="slider_value_fmt">값: %1$s</string>
+    <string name="slider_value_default_fmt">값: %1$s (기본값)</string>
+    <string name="setting_bg_style">배경 스타일</string>
+    <string name="setting_mono_mode">단색·흰색/검정 커버 보정 모드</string>
+    <string name="setting_cover_style">앨범 커버 스타일</string>
+    <string name="setting_bg_speed_title">배경 애니메이션 속도</string>
+    <string name="setting_bg_speed_desc">0으로 내리면 배경이 멈추며, 기본값은 10(최대 20)입니다.</string>
+    <string name="setting_bg_scrim_title">배경 어둡기 보정</string>
+    <string name="setting_bg_scrim_desc">높일수록 글자 가독성이 강해지고, 낮출수록 배경 색감이 더 선명해집니다.</string>
+    <string name="setting_spec_badge_title">오디오 스펙 배지 표시</string>
+    <string name="setting_spec_badge_desc">앨범 커버 아래에 코덱 · 비트깊이 · 샘플레이트 · kbps 정보를 표시합니다. 탭하면 신호 경로가 열립니다.</string>
+    <string name="setting_inline_lyrics_title">커버 화면 2줄 가사 표시</string>
+    <string name="setting_inline_lyrics_desc">재생바 위에 현재 줄(단어별 하이라이트)과 다음 줄 가사를 미리 보여줍니다.</string>
+    <string name="setting_bottom_actions_title">재생 화면 하단 버튼 구성</string>
+    <string name="setting_bottom_actions_desc">%1$d / %2$d개 표시 중 · 취침 타이머, 신호 경로 등 하단 버튼의 종류와 순서를 자유롭게 편집합니다.</string>
+    <string name="bottom_actions_dialog_title">하단 버튼 구성 및 정렬</string>
+    <string name="bottom_actions_dialog_hint">간격이 겹치지 않도록 최대 %1$d개까지 추가할 수 있으며, 화살표로 왼쪽→오른쪽 순서를 바꿀 수 있습니다.</string>
+    <string name="bottom_actions_section_active">현재 표시 중인 버튼 (%1$d / %2$d)</string>
+    <string name="bottom_actions_section_available">추가 가능한 버튼</string>
+    <string name="bottom_actions_move_up">왼쪽으로 이동</string>
+    <string name="bottom_actions_move_down">오른쪽으로 이동</string>
+    <string name="bottom_actions_add">버튼 추가</string>
+    <string name="bottom_actions_remove">버튼 제거</string>
+
+    <!-- Lyrics settings -->
+    <string name="setting_lyrics_size_title">가사 글자 크기</string>
+    <string name="setting_lyrics_size_desc">전체 가사 화면의 글자 크기를 1 pt 단위로 조절합니다 (20–38 pt).</string>
+    <string name="setting_lyrics_align">가사 정렬</string>
+    <string name="setting_lyrics_blur_title">비활성 가사 블러 강도</string>
+    <string name="setting_lyrics_blur_desc">Android 12 이상에서 현재 줄에서 멀어질수록 흐려지는 강도를 1 단위로 조절합니다 (0–20).</string>
+    <string name="setting_word_sync_title">단어별 Karaoke 하이라이트</string>
+    <string name="setting_word_sync_desc">Enhanced LRC / 음절 타임스탬프가 있는 가사에서 단어 단위로 색이 차오르게 표시합니다.</string>
+    <string name="setting_duet_right_title">듀엣 가사(v2:) 우측 정렬</string>
+    <string name="setting_duet_right_desc">FLAC 태그 안의 v1:/v2: 화자 문구는 화면에서 숨기고, 듀엣(v2:) 가사를 오른쪽으로 깔끔하게 분리합니다.</string>
+    <string name="setting_lrclib_title">LRCLIB 온라인 가사 자동 Fallback</string>
+    <string name="setting_lrclib_desc">파일 임베디드 태그와 .lrc 파일에 가사가 없을 때만 자동으로 LRCLIB에서 검색해 캐시에 저장합니다.</string>
+    <string name="setting_clear_cache_title">LRCLIB 가사 캐시 비우기</string>
+    <string name="setting_clear_cache_desc">저장된 온라인 가사와 수동 선택 기록을 초기화합니다. 원본 음악 파일의 임베디드 가사는 건드리지 않습니다.</string>
+    <string name="setting_lyrics_offset_title">현재 곡 가사 싱크 미세조정 (%1$s)</string>
+    <string name="setting_lyrics_offset_desc">현재 재생 중인 곡의 가사 타이밍을 앞당기거나 늦춥니다. 현재 가사 출처: %1$s</string>
+    <string name="setting_lyrics_offset_none">곡을 재생한 상태에서 해당 곡의 가사 싱크를 미세조정할 수 있습니다.</string>
+    <string name="action_reset">초기화</string>
+
+    <!-- Library settings & Excluded folders -->
+    <string name="setting_excluded_folders_title">제외할 폴더 지정</string>
+    <string name="setting_excluded_folders_desc">현재 %1$d개 폴더 제외됨 — 통화녹음, 알림음, 음성메모 등이 음악 목록에 뜨지 않도록 숨깁니다.</string>
+    <string name="setting_min_duration_title">최소 곡 길이 필터 (%1$d초)</string>
+    <string name="setting_min_duration_desc">설정한 길이보다 짧은 효과음·알림음을 라이브러리에서 자동으로 숨깁니다.</string>
+    <string name="duration_off">제한 없음</string>
+    <string name="duration_sec">%1$d초</string>
+    <string name="setting_rescan_title">라이브러리 다시 스캔</string>
+    <string name="setting_rescan_desc">새로 복사한 FLAC/MP3 파일이 목록에 바로 보이지 않을 때 MediaStore를 다시 불러옵니다.</string>
+
+    <string name="excluded_title">제외할 폴더 관리</string>
+    <string name="excluded_desc">스위치를 켠 폴더(및 하위 폴더)의 오디오 파일은 곡 · 앨범 · 아티스트 목록에서 자동으로 제외됩니다. 실제 파일은 삭제되지 않습니다.</string>
+    <string name="excluded_auto_preset">통화녹음 · 알림 · 음성메모 폴더 자동 제외</string>
+    <string name="excluded_manual_label">폴더 경로 직접 추가</string>
+    <string name="excluded_empty">감지된 오디오 폴더가 없습니다.</string>
+    <string name="excluded_folder_meta">%1$d개 파일 · %2$s</string>
+    <string name="action_embed_lyrics">오디오 파일에 가사 바로 임베딩</string>
+    <string name="cover_aspect_original_label">원본 비율 (잘림 방지)</string>
+    <string name="cover_aspect_original_desc">유튜브 다운로드 곡의 16:9 썸네일 등 비정사각 이미지를 잘라내지 않고 그대로 보여줍니다.</string>
+    <string name="cover_aspect_square_label">정사각형 채우기 (1:1)</string>
+    <string name="cover_aspect_square_desc">모든 앨범아트를 1:1 정사각형 프레임에 꽉 차게 잘라 표시합니다.</string>
+    <string name="fps_dynamic_label">동적 자동 (LTPO)</string>
+    <string name="fps_dynamic_desc">화면을 움직일 때만 주사율을 올리고 대기 시 낮춰 부드러움과 배터리를 모두 챙깁니다.</string>
+    <string name="fps_high_label">고주사율 우선 (120Hz+)</string>
+    <string name="fps_high_desc">기기가 지원하는 최고 주사율을 우선 사용해 가사 스크롤과 배경 애니메이션을 극대화합니다.</string>
+    <string name="fps_60_label">60Hz 절전 모드</string>
+    <string name="fps_60_desc">프레임을 약 60Hz로 제한해 배터리 소모와 발열을 줄입니다.</string>
+    <string name="setting_cover_aspect">앨범아트 비율</string>
+    <string name="setting_frame_rate">동적 주사율 (프레임)</string>
+    <string name="setting_expressive_seekbar_title">Material 3 Expressive 물결 재생바</string>
+    <string name="setting_expressive_seekbar_desc">재생 중에는 시크바가 부드러운 물결 모양으로 움직이고, 일시정지나 드래그 시 평평하게 바뀝니다.</string>
+    <string name="setting_seekbar_lyrics_title">재생바 따라오는 가사 미리보기</string>
+    <string name="setting_seekbar_lyrics_desc">재생바 손잡이 위치를 따라 현재 시점 또는 탐색 중인 위치의 가사 한 줄을 말풍선으로 보여줍니다.</string>
+    <string name="setting_song_sections_title">곡 파트(인트로/벌스/후렴) 및 시간 표시</string>
+    <string name="setting_song_sections_desc">가사 구조와 간주를 분석해 재생바 위에 파트 구간 선과 현재 파트 이름·시간을 표시합니다.</string>
+    <string name="section_intro">인트로</string>
+    <string name="section_verse">벌스 %1$d</string>
+    <string name="section_chorus">후렴</string>
+    <string name="section_bridge">브릿지</string>
+    <string name="section_interlude">간주</string>
+    <string name="section_outro">아웃트로</string>
+    <string name="lyrics_src_youtube">유튜브 자막</string>
+    <string name="lyrics_tab_lrclib">LRCLIB</string>
+    <string name="lyrics_tab_youtube">YouTube</string>
+    <string name="yt_query_label">검색어 또는 유튜브 URL 붙여넣기</string>
+    <string name="yt_caption_hint">유튜브 영상의 싱크 자막을 가져와 가사로 적용합니다.</string>
+    <string name="banner_embed_flac_success">FLAC 파일 태그에 가사를 직접 임베딩했습니다.</string>
+    <string name="banner_embed_lrc_fallback">같은 폴더에 로컬 .lrc 가사 파일로 저장했습니다.</string>
+    <string name="banner_embed_no_lyrics">임베딩할 가사가 아직 불러와지지 않았습니다.</string>
+    <string name="banner_embed_failed">가사 임베딩 실패: %1$s</string>
+    <string name="setting_embed_lyrics_desc">현재 가사를 FLAC 파일의 LYRICS 태그에 직접 기록합니다. (MP3/M4A/WAV 등은 동폴더 .lrc로 안전 저장)</string>
+    <string name="setting_superlyric_title">SuperLyric 상태바 · 알림 가사 연동</string>
+    <string name="setting_superlyric_desc">HChenX SuperLyric 공식 API(v4 · 3.x 호환)로 싱크·단어별 가사를 상태바/알림에 직접 전달합니다. 상태: %1$s</string>
+    <string name="superlyric_status_connected">서비스 연결됨 (API v%1$d) · 최근: %2$s</string>
+    <string name="superlyric_status_legacy">구버전 3.x 서비스 감지 · 최근: %1$s</string>
+    <string name="superlyric_status_unavailable">서비스 미감지 (SuperLyric LSPosed 모듈 활성화 필요)</string>
+    <string name="superlyric_status_disabled">비활성화됨</string>
+    <string name="setting_lyrics_source_mode">가사 소스 우선순위</string>
+    <string name="lyrics_source_sheet_title">가사 소스 선택</string>
+    <string name="lyrics_mode_auto_label">자동 (임베디드 → LRCLIB)</string>
+    <string name="lyrics_mode_auto_short">자동</string>
+    <string name="lyrics_mode_auto_desc">파일 임베디드 태그나 .lrc를 먼저 쓰고, 없을 때만 LRCLIB에서 가져옵니다.</string>
+    <string name="lyrics_mode_embedded_label">임베디드 / 로컬 전용</string>
+    <string name="lyrics_mode_embedded_short">로컬</string>
+    <string name="lyrics_mode_embedded_desc">음악 파일 안의 태그 또는 같은 폴더 .lrc 가사만 사용합니다.</string>
+    <string name="lyrics_mode_lrclib_label">LRCLIB 온라인 우선</string>
+    <string name="lyrics_mode_lrclib_short">LRCLIB</string>
+    <string name="lyrics_mode_lrclib_desc">LRCLIB 싱크 가사를 우선 사용하고, 없을 때만 파일 태그를 사용합니다.</string>
+</resources>

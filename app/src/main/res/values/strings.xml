@@ -1,0 +1,368 @@
+<resources>
+    <string name="app_name">PureTone</string>
+
+    <!-- Navigation & common -->
+    <string name="nav_songs">Songs</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_artists">Artists</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="action_search">Search</string>
+    <string name="action_quick_probe">Probe &amp; auto optimize audio</string>
+    <string name="action_excluded_folders">Excluded folders</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_create">Create</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_more">More</string>
+    <string name="action_exclude">Exclude</string>
+    <string name="action_shuffle_play">Shuffle play</string>
+    <string name="action_new_playlist">New playlist</string>
+    <string name="action_add_to_playlist">Add to playlist</string>
+    <string name="action_play_pause">Play / Pause</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_previous">Previous track</string>
+    <string name="action_next">Next track</string>
+    <string name="action_repeat_shuffle">Repeat / Shuffle</string>
+    <string name="action_sleep_timer">Sleep timer</string>
+    <string name="action_audio_path">Audio signal path</string>
+    <string name="action_output_device">Output device switcher</string>
+    <string name="action_queue">Queue</string>
+    <string name="action_lyrics">Lyrics</string>
+    <string name="action_back_to_cover">Back to cover</string>
+    <string name="action_allow_permission">Grant permission</string>
+
+    <!-- Library metadata fallbacks -->
+    <string name="unknown_title">Unknown title</string>
+    <string name="unknown_artist">Unknown artist</string>
+    <string name="unknown_album">Unknown album</string>
+    <string name="search_hint">Search songs, artists, albums</string>
+    <string name="artist_stats">%1$d albums · %2$d songs</string>
+    <string name="playlist_track_count">%1$d songs</string>
+    <string name="empty_songs_scanning">Scanning audio library…</string>
+    <string name="empty_songs_none">No songs to display.\nPull down to scan, or check excluded folders and duration filter.</string>
+    <string name="empty_playlists">No playlists yet.\nTap + to create one.</string>
+    <string name="create_playlist_title">New playlist</string>
+    <string name="playlist_name_label">Name</string>
+    <string name="playlist_add_empty">Create a playlist first.</string>
+    <string name="permission_title">Audio permission required</string>
+    <string name="permission_body">Allow audio file access to load local FLAC, MP3, and WAV music along with embedded lyrics.</string>
+
+    <!-- Banners -->
+    <string name="banner_added_to_playlist">Added track to playlist.</string>
+    <string name="banner_lyrics_cache_cleared">Lyrics cache cleared.</string>
+    <string name="banner_probe_applied">Audio driver check complete: optimal settings applied.</string>
+    <string name="banner_probe_done">Audio driver check complete.</string>
+    <string name="banner_no_non_music_folders">No call recording or notification folders detected.</string>
+    <string name="banner_excluded_non_music_count">Excluded %1$d non-music folders.</string>
+    <string name="banner_rescan_started">Rescanning music library…</string>
+
+    <!-- Audio routing mode -->
+    <string name="routing_auto_label">Auto (Per Device)</string>
+    <string name="routing_auto_desc">Detects USB DAC, Bluetooth, or speaker connections and switches to the rule configured below.</string>
+    <string name="routing_manual_label">Manual Fixed</string>
+    <string name="routing_manual_desc">Always uses the single output engine you choose, regardless of the connected device.</string>
+
+    <!-- Audio backends -->
+    <string name="backend_float_label">32-bit Float PCM (High-Precision)</string>
+    <string name="backend_float_short">32-bit Float</string>
+    <string name="backend_float_desc">Most stable across speakers, Bluetooth (LDAC/aptX), and wired headsets with full dynamic range.</string>
+    <string name="backend_bp_label">Android 14+ Bit-Perfect (Official)</string>
+    <string name="backend_bp_short">OS Bit-Perfect</string>
+    <string name="backend_bp_desc">Sends native sample rates directly to a USB DAC without resampling (SRC) when supported by HAL.</string>
+    <string name="backend_usb_excl_label">USB DAC Exclusive Direct (UAC)</string>
+    <string name="backend_usb_excl_short">USB Exclusive</string>
+    <string name="backend_usb_excl_desc">Bypasses Android mixer and vendor HAL completely via libusbdac. Other app sounds may be blocked while playing.</string>
+    <string name="backend_direct_label">Direct PCM (Hi-Res Direct)</string>
+    <string name="backend_direct_short">Direct PCM</string>
+    <string name="backend_direct_desc">Bypasses system mixer effects using a 24/32-bit PCM direct path on supported devices.</string>
+    <string name="backend_offload_label">Gapless Audio Offload (Low Power)</string>
+    <string name="backend_offload_short">Offload</string>
+    <string name="backend_offload_desc">Offloads decoding to the DSP to save battery. Real-time EQ and effects may be limited.</string>
+
+    <!-- Route types -->
+    <string name="route_usb_dac">USB DAC</string>
+    <string name="route_bluetooth">Bluetooth</string>
+    <string name="route_wired">Wired Headphones</string>
+    <string name="route_speaker">Built-in Speaker</string>
+    <string name="device_wired_default">Wired Headset / Headphones</string>
+    <string name="device_bt_default">Bluetooth Audio</string>
+    <string name="device_usb_default">USB Audio DAC</string>
+    <string name="device_speaker_default">Built-in Speaker</string>
+    <string name="device_earpiece">Earpiece</string>
+    <string name="device_bt_sco">Bluetooth SCO</string>
+    <string name="device_usb_device">USB Audio Device</string>
+    <string name="device_usb_headset">USB Headset / DAC</string>
+    <string name="device_usb_accessory">USB Accessory</string>
+    <string name="device_hdmi">HDMI</string>
+    <string name="device_le_headset">LE Audio Headset</string>
+    <string name="device_le_speaker">LE Audio Speaker</string>
+    <string name="device_other">Other Output (%1$d)</string>
+
+    <!-- Audio capability prober -->
+    <string name="probe_bp_pre14">Unsupported (below Android 14 — use USB Exclusive UAC driver)</string>
+    <string name="probe_bp_no_usb">API supported (verifies live when a USB DAC is attached)</string>
+    <string name="probe_bp_verified">Verified supported (Bit-Perfect path available on attached USB DAC)</string>
+    <string name="probe_bp_blocked">Vendor HAL restriction detected (USB Exclusive UAC bypass recommended)</string>
+    <string name="probe_reason_usb_bp">USB DAC: Android 14+ Bit-Perfect API is available for stable native output.</string>
+    <string name="probe_reason_usb_excl">USB DAC: OS Bit-Perfect is unavailable or restricted, so libusbdac Exclusive UAC is selected.</string>
+    <string name="probe_reason_usb_float">USB DAC: USB Host unsupported; falling back to 32-bit Float PCM.</string>
+    <string name="probe_reason_bt">Bluetooth: 32-bit Float PCM provides optimal stability and compatibility.</string>
+    <string name="probe_reason_wired_direct">Wired/Speaker: Direct PCM path detected — selecting Direct PCM to bypass system mixer effects.</string>
+    <string name="probe_reason_wired_float">Wired/Speaker: 32-bit Float PCM matches the system mixer reliably.</string>
+    <string name="probe_reason_oem_bypass_on">OEM EQ Bypass: Direct path &amp; Spatializer block enabled to avoid Dolby/Dirac/OReality coloring.</string>
+    <string name="probe_reason_oem_bypass_partial">OEM EQ Bypass: Spatializer disabled; full HAL bypass requires Direct PCM or a USB DAC.</string>
+    <string name="probe_oem_bypass_direct_and_spatial">Supported (Direct PCM + Spatializer block)</string>
+    <string name="probe_oem_bypass_direct">Supported (Direct PCM path)</string>
+    <string name="probe_oem_bypass_usb_only">USB DAC only (Bit-Perfect / UAC exclusive)</string>
+    <string name="probe_oem_bypass_partial">Partial (Spatializer blocked · system mixer active)</string>
+    <string name="probe_result_oem_bypass">• OEM EQ / DSP bypass direct: %1$s</string>
+    <string name="setting_bypass_oem_title">Bypass OEM EQ &amp; system DSP (Direct)</string>
+    <string name="setting_bypass_oem_desc">Disables Spatializer/Dolby/OReality audio hooks and avoids opening system EQ sessions for a clean direct audio path.</string>
+    <string name="signal_stage_dsp">5. OEM EQ / DSP bypass</string>
+    <string name="signal_dsp_bypass_on">Active — Spatializer &amp; system EQ session bypassed</string>
+    <string name="signal_dsp_bypass_off">Off — Android/OEM audio effects allowed</string>
+    <string name="probe_reason_ffmpeg">Decoder: Enabling FFmpeg software decoder bypasses OEM MediaCodec limits.</string>
+
+    <!-- Background styles -->
+    <string name="bg_fluid_label">Fluid Artwork Mesh</string>
+    <string name="bg_fluid_desc">Flowing, softly blurred colors extracted from the current album artwork.</string>
+    <string name="bg_static_label">Static Blur</string>
+    <string name="bg_static_desc">Keeps artwork colors gently blurred without animation to save battery.</string>
+    <string name="bg_dark_label">Solid Dark</string>
+    <string name="bg_dark_desc">Minimal deep charcoal background focused on artwork and lyrics.</string>
+    <string name="bg_oled_label">OLED True Black</string>
+    <string name="bg_oled_desc">Pure #000000 black background to reduce glare and power usage at night.</string>
+
+    <!-- Monochrome cover modes -->
+    <string name="mono_charcoal_label">Deep Charcoal (Recommended)</string>
+    <string name="mono_charcoal_desc">Prevents white or black covers from turning muddy gray while keeping white text crisp.</string>
+    <string name="mono_auto_light_label">Auto Light Theme</string>
+    <string name="mono_auto_light_desc">Switches to a clean white background with dark text on bright monochrome covers.</string>
+    <string name="mono_oled_label">OLED Black Fallback</string>
+    <string name="mono_oled_desc">Uses pure black whenever a monochrome cover is detected.</string>
+
+    <!-- Cover art styles -->
+    <string name="cover_rounded_label">Rounded Artwork</string>
+    <string name="cover_rounded_desc">Clean modern square cover with softly rounded corners.</string>
+    <string name="cover_jewel_label">CD Jewel Case</string>
+    <string name="cover_jewel_desc">Adds a translucent acrylic spine and subtle glass sheen.</string>
+    <string name="cover_vinyl_label">Vinyl LP Disc</string>
+    <string name="cover_vinyl_desc">Spinning black vinyl record with the artwork as the center label.</string>
+
+    <!-- Lyrics alignment & sources -->
+    <string name="align_start_label">Left Aligned</string>
+    <string name="align_start_desc">Clean left-aligned layout for natural line-by-line reading.</string>
+    <string name="align_center_label">Center Aligned</string>
+    <string name="align_center_desc">Centers lyric lines symmetrically on screen.</string>
+    <string name="lyrics_src_embedded">Embedded tag</string>
+    <string name="lyrics_src_sidecar">Local .lrc</string>
+    <string name="lyrics_src_cache">LRCLIB (cached)</string>
+    <string name="lyrics_src_online">LRCLIB online</string>
+    <string name="lyrics_src_manual">Manual selection</string>
+    <string name="lyrics_src_none">No lyrics</string>
+
+    <!-- Now Playing UI -->
+    <string name="player_nothing_playing">Nothing is playing</string>
+    <string name="player_go_back">Go back</string>
+    <string name="player_inline_no_lyrics">No lyrics · Tap to search</string>
+    <string name="player_lyrics_loading">Loading lyrics…</string>
+    <string name="player_lyrics_not_found">No embedded or online lyrics found</string>
+    <string name="player_lyrics_search_btn">Search LRCLIB manually</string>
+    <string name="player_sync_label">Sync</string>
+    <string name="player_queue_header">Queue (%1$d tracks)</string>
+    <string name="player_more_lyrics_source">Lyrics source (%1$s)</string>
+    <string name="player_more_search_lrclib">Search lyrics on LRCLIB</string>
+    <string name="player_more_signal_path">Audio signal path &amp; driver info</string>
+    <string name="player_more_open_settings">Open player, lyrics &amp; audio settings</string>
+    <string name="player_tab_lyrics">Lyrics</string>
+    <string name="player_tab_queue">Queue</string>
+    <string name="signal_title">Live Audio Signal Path</string>
+    <string name="signal_stage_source">1. Source file</string>
+    <string name="signal_stage_source_analyzing">Analyzing…</string>
+    <string name="signal_stage_decoder">2. Decoder</string>
+    <string name="signal_decoder_ffmpeg">FFmpeg software decoder (bypasses OS MediaCodec)</string>
+    <string name="signal_decoder_system">Android built-in MediaCodec</string>
+    <string name="signal_stage_engine">3. Output engine</string>
+    <string name="signal_stage_device">4. Output device</string>
+    <string name="signal_open_settings">Open driver probe &amp; output settings</string>
+    <string name="sleep_timer_title">Sleep timer</string>
+    <string name="sleep_timer_minutes">Stop playback in %1$d min</string>
+    <string name="sleep_timer_cancel">Cancel timer</string>
+    <string name="lrclib_dialog_title">Search LRCLIB Lyrics</string>
+    <string name="lrclib_query_label">Title or artist</string>
+    <string name="lrclib_searching">Searching…</string>
+    <string name="lrclib_no_results">No results found.</string>
+    <string name="lrclib_synced">Synced</string>
+    <string name="lrclib_plain">Plain text</string>
+
+    <!-- Settings categories -->
+    <string name="settings_cat_audio_title">Audio &amp; Output Engine</string>
+    <string name="settings_cat_audio_summary">%1$s · %2$s · FFmpeg %3$s</string>
+    <string name="settings_cat_appearance_title">Player &amp; Appearance</string>
+    <string name="settings_cat_appearance_summary">%1$s · %2$s · %3$s</string>
+    <string name="settings_cat_lyrics_title">Lyrics &amp; LRCLIB</string>
+    <string name="settings_cat_lyrics_summary">%1$dpt · %2$s · LRCLIB %3$s</string>
+    <string name="settings_cat_library_title">Library &amp; Folders</string>
+    <string name="settings_cat_library_summary">%1$d excluded · Min %2$ds</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+    <string name="state_supported">Supported</string>
+    <string name="state_unsupported">Unsupported</string>
+    <string name="state_ready">Ready</string>
+    <string name="state_not_found">Not found</string>
+    <string name="state_excluded">Excluded</string>
+    <string name="state_shown">Shown</string>
+
+    <!-- Audio settings -->
+    <string name="probe_card_title">Driver Probe &amp; Auto Optimize</string>
+    <string name="probe_card_status">Connected: %1$s (%2$s) · Active: %3$s</string>
+    <string name="probe_card_desc">Silently probes Android HAL, Bit-Perfect, Direct PCM, Offload, and USB UAC support, then applies optimal settings automatically.</string>
+    <string name="probe_btn_apply">Probe &amp; Auto Apply</string>
+    <string name="probe_btn_only">Probe Only</string>
+    <string name="probe_result_header">Results · %1$s (%2$s)</string>
+    <string name="probe_result_hal">• HAL native sample rate: %1$d Hz (buffer %2$d frames)</string>
+    <string name="probe_result_bp">• Android 14+ Bit-Perfect: %1$s</string>
+    <string name="probe_result_direct">• Direct PCM 24-bit / Float: %1$s / %2$s</string>
+    <string name="probe_result_offload">• Offload playback: %1$s</string>
+    <string name="probe_result_uac">• USB Exclusive UAC (libusbdac): %1$s (%2$d attached)</string>
+    <string name="probe_result_ffmpeg">• FFmpeg software decoder: %1$s</string>
+    <string name="probe_result_reasons_title">Why these settings were chosen</string>
+
+    <string name="setting_routing_mode">Output routing mode</string>
+    <string name="setting_usb_backend">USB DAC output engine</string>
+    <string name="setting_bt_backend">Bluetooth output engine</string>
+    <string name="setting_wired_backend">Wired 3.5mm / Speaker engine</string>
+    <string name="setting_manual_backend">Fixed output engine</string>
+    <string name="setting_ffmpeg_title">Prefer FFmpeg software decoder</string>
+    <string name="setting_ffmpeg_desc">Bypasses Android MediaCodec to decode FLAC, ALAC, WAV, OPUS, and APE at full precision.</string>
+    <string name="setting_float_title">32-bit Float PCM output</string>
+    <string name="setting_float_desc">Passes 32-bit float audio to AudioTrack to minimize quantization noise during mixing and volume scaling.</string>
+    <string name="setting_gapless_title">Gapless playback</string>
+    <string name="setting_gapless_desc">Removes tiny silent gaps between consecutive tracks in live or continuous albums.</string>
+    <string name="setting_usb_log_title">USB DAC diagnostic log</string>
+    <string name="setting_usb_log_desc">Inspect live libusbdac attach status, UAC descriptor parsing, and fallback reasons.</string>
+    <string name="usb_log_empty">No USB DAC events logged yet. Connect a USB DAC or enable USB Exclusive mode to populate logs.</string>
+
+    <!-- Appearance settings -->
+    <string name="setting_app_font">App font</string>
+    <string name="setting_haptics_title">Button haptic feedback</string>
+    <string name="setting_haptics_desc">Crisp tactile vibration when tapping buttons, sliders, and transport controls.</string>
+    <string name="font_gyeol_flex_label">Gyeol Flex (Built-in Default)</string>
+    <string name="font_gyeol_flex_desc">Embedded open-source Gyeol Flex variable font across every weight and screen.</string>
+    <string name="font_system_label">Android System Font</string>
+    <string name="font_system_desc">Uses Android\'s base Typeface.DEFAULT system font.</string>
+    <string name="slider_value_fmt">Value: %1$s</string>
+    <string name="slider_value_default_fmt">Value: %1$s (Default)</string>
+    <string name="setting_bg_style">Background style</string>
+    <string name="setting_mono_mode">Monochrome / white cover fix</string>
+    <string name="setting_cover_style">Album cover style</string>
+    <string name="setting_bg_speed_title">Background animation speed</string>
+    <string name="setting_bg_speed_desc">Set to 0 for a still background; 10 is normal speed (up to 20).</string>
+    <string name="setting_bg_scrim_title">Background scrim darkness</string>
+    <string name="setting_bg_scrim_desc">Higher values improve text legibility; lower values reveal more color.</string>
+    <string name="setting_spec_badge_title">Show audio spec badge</string>
+    <string name="setting_spec_badge_desc">Displays codec, bit depth, sample rate, and bitrate below the cover. Tap to inspect the signal path.</string>
+    <string name="setting_inline_lyrics_title">Show 2-line lyrics on cover</string>
+    <string name="setting_inline_lyrics_desc">Previews the active line (with word highlight) and the next line above the seekbar.</string>
+    <string name="setting_bottom_actions_title">Player bottom action buttons</string>
+    <string name="setting_bottom_actions_desc">%1$d / %2$d active · Reorder or choose which quick buttons appear below the controls.</string>
+    <string name="bottom_actions_dialog_title">Customize bottom buttons</string>
+    <string name="bottom_actions_dialog_hint">Select up to %1$d buttons for clean spacing and use arrows to change their left-to-right order.</string>
+    <string name="bottom_actions_section_active">Shown on player (%1$d / %2$d)</string>
+    <string name="bottom_actions_section_available">Available buttons</string>
+    <string name="bottom_actions_move_up">Move left</string>
+    <string name="bottom_actions_move_down">Move right</string>
+    <string name="bottom_actions_add">Add button</string>
+    <string name="bottom_actions_remove">Remove button</string>
+
+    <!-- Lyrics settings -->
+    <string name="setting_lyrics_size_title">Lyrics font size</string>
+    <string name="setting_lyrics_size_desc">Adjusts fullscreen lyrics text size in 1 pt steps (20–38 pt).</string>
+    <string name="setting_lyrics_align">Lyrics alignment</string>
+    <string name="setting_lyrics_blur_title">Inactive line blur</string>
+    <string name="setting_lyrics_blur_desc">Controls distance blur on Android 12+ for non-active lyric lines (0–20).</string>
+    <string name="setting_word_sync_title">Word-by-word karaoke highlight</string>
+    <string name="setting_word_sync_desc">Sweeps highlight across words when Enhanced LRC or syllable timestamps exist.</string>
+    <string name="setting_duet_right_title">Right-align duet vocals (v2:)</string>
+    <string name="setting_duet_right_desc">Hides raw v1:/v2: speaker prefixes and aligns duet (v2:) lines on the right.</string>
+    <string name="setting_lrclib_title">LRCLIB automatic fallback</string>
+    <string name="setting_lrclib_desc">Searches LRCLIB automatically and caches results only when no embedded tag or .lrc exists.</string>
+    <string name="setting_clear_cache_title">Clear LRCLIB cache</string>
+    <string name="setting_clear_cache_desc">Deletes cached online lyrics and manual selections. Embedded tags inside audio files are never touched.</string>
+    <string name="setting_lyrics_offset_title">Lyrics timing offset (%1$s)</string>
+    <string name="setting_lyrics_offset_desc">Shift synced lyrics earlier or later for the currently playing track. Source: %1$s</string>
+    <string name="setting_lyrics_offset_none">Play a song first to adjust its lyrics timing offset.</string>
+    <string name="action_reset">Reset</string>
+
+    <!-- Library settings & Excluded folders -->
+    <string name="setting_excluded_folders_title">Manage excluded folders</string>
+    <string name="setting_excluded_folders_desc">%1$d excluded — hide call recordings, alarms, or voice notes from your library.</string>
+    <string name="setting_min_duration_title">Minimum track duration (%1$ds)</string>
+    <string name="setting_min_duration_desc">Automatically hides short sound effects and notification clips shorter than this limit.</string>
+    <string name="duration_off">No limit</string>
+    <string name="duration_sec">%1$ds</string>
+    <string name="setting_rescan_title">Rescan music library</string>
+    <string name="setting_rescan_desc">Reload MediaStore if newly copied FLAC or MP3 files do not appear yet.</string>
+
+    <string name="excluded_title">Excluded Folders</string>
+    <string name="excluded_desc">Audio files inside toggled folders (and their subfolders) are hidden from Songs, Albums, and Artists. Files are never deleted.</string>
+    <string name="excluded_auto_preset">Auto-exclude recordings, alarms &amp; voice notes</string>
+    <string name="excluded_manual_label">Add folder path</string>
+    <string name="excluded_empty">No audio folders detected.</string>
+    <string name="excluded_folder_meta">%1$d files · %2$s</string>
+    <string name="action_embed_lyrics">Embed lyrics into audio file</string>
+    <string name="cover_aspect_original_label">Original Ratio (No Crop)</string>
+    <string name="cover_aspect_original_desc">Shows 16:9 YouTube thumbnails and wide artwork in full without cropping.</string>
+    <string name="cover_aspect_square_label">Square Crop (1:1)</string>
+    <string name="cover_aspect_square_desc">Crops artwork to fill a classic 1:1 square frame.</string>
+    <string name="fps_dynamic_label">Auto Dynamic (LTPO)</string>
+    <string name="fps_dynamic_desc">Lets Android scale refresh rate dynamically for smoothness and battery balance.</string>
+    <string name="fps_high_label">High Smooth (120Hz+)</string>
+    <string name="fps_high_desc">Prefers your display\'s highest refresh rate for ultra-fluid lyrics and wave animations.</string>
+    <string name="fps_60_label">60Hz Battery Saver</string>
+    <string name="fps_60_desc">Caps animation refresh rate around 60Hz to minimize power draw.</string>
+    <string name="setting_cover_aspect">Artwork aspect ratio</string>
+    <string name="setting_frame_rate">Display refresh rate</string>
+    <string name="setting_expressive_seekbar_title">Material 3 Expressive wavy seekbar</string>
+    <string name="setting_expressive_seekbar_desc">Animates a gentle sine wave along the progress bar while playing and flattens smoothly when paused.</string>
+    <string name="setting_seekbar_lyrics_title">Floating lyric bubble on seekbar</string>
+    <string name="setting_seekbar_lyrics_desc">Shows a compact lyric preview following the seekbar thumb while playing or scrubbing.</string>
+    <string name="setting_song_sections_title">Show song sections / parts</string>
+    <string name="setting_song_sections_desc">Marks detected Intro, Verse, Chorus, Bridge, and Outro segments with timestamps along the seekbar.</string>
+    <string name="section_intro">Intro</string>
+    <string name="section_verse">Verse %1$d</string>
+    <string name="section_chorus">Chorus</string>
+    <string name="section_bridge">Bridge</string>
+    <string name="section_interlude">Interlude</string>
+    <string name="section_outro">Outro</string>
+    <string name="lyrics_src_youtube">YouTube captions</string>
+    <string name="lyrics_tab_lrclib">LRCLIB</string>
+    <string name="lyrics_tab_youtube">YouTube</string>
+    <string name="yt_query_label">Search or paste YouTube URL</string>
+    <string name="yt_caption_hint">Captures synced subtitles from YouTube videos.</string>
+    <string name="banner_embed_flac_success">Embedded lyrics directly into FLAC file.</string>
+    <string name="banner_embed_lrc_fallback">Saved synced lyrics as a local .lrc sidecar file.</string>
+    <string name="banner_embed_no_lyrics">No lyrics loaded to embed yet.</string>
+    <string name="banner_embed_failed">Could not embed lyrics: %1$s</string>
+    <string name="setting_embed_lyrics_desc">Writes current synced lyrics directly into FLAC metadata tags (or a sibling .lrc file for MP3/M4A/WAV).</string>
+    <string name="setting_superlyric_title">SuperLyric status-bar / notification lyrics</string>
+    <string name="setting_superlyric_desc">Publishes synced &amp; word-by-word lyrics natively via HChenX SuperLyric API (v4 &amp; 3.x). Status: %1$s</string>
+    <string name="superlyric_status_connected">Service detected (API v%1$d) · Last: %2$s</string>
+    <string name="superlyric_status_legacy">Legacy 3.x service detected · Last: %1$s</string>
+    <string name="superlyric_status_unavailable">Service not detected (enable SuperLyric LSPosed module)</string>
+    <string name="superlyric_status_disabled">Disabled</string>
+    <string name="setting_lyrics_source_mode">Lyrics source priority</string>
+    <string name="lyrics_source_sheet_title">Lyrics source</string>
+    <string name="lyrics_mode_auto_label">Auto (Embedded → LRCLIB)</string>
+    <string name="lyrics_mode_auto_short">Auto</string>
+    <string name="lyrics_mode_auto_desc">Uses embedded tags or .lrc first, then falls back to LRCLIB automatically.</string>
+    <string name="lyrics_mode_embedded_label">Embedded / Local only</string>
+    <string name="lyrics_mode_embedded_short">Local</string>
+    <string name="lyrics_mode_embedded_desc">Loads only lyrics stored in the audio file or sibling .lrc file.</string>
+    <string name="lyrics_mode_lrclib_label">Prefer LRCLIB Online</string>
+    <string name="lyrics_mode_lrclib_short">LRCLIB</string>
+    <string name="lyrics_mode_lrclib_desc">Prefers LRCLIB synced lyrics and falls back to embedded tags only if unavailable.</string>
+</resources>

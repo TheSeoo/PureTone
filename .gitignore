@@ -1,0 +1,25 @@
+# Gradle & Android build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystores (keep personal keys out of git)
+*.jks
+*.keystore
+keystore/
+keystore.properties
+
+# macOS
+.DS_Store
+._*
