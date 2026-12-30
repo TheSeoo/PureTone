@@ -22,8 +22,6 @@
 
 ## Screenshots
 
-> Drop images with the matching filenames into `docs/screenshots/` to display them here automatically.
-
 | Library | Now Playing | Fullscreen Lyrics | Settings |
 | :---: | :---: | :---: | :---: |
 | ![Library](docs/screenshots/library.png) | ![Now Playing](docs/screenshots/now_playing.png) | ![Lyrics](docs/screenshots/lyrics.png) | ![Settings](docs/screenshots/settings.png) |

@@ -22,8 +22,6 @@
 
 ## 스크린샷
 
-> 아래 `docs/screenshots/` 폴더에 동일한 파일명으로 이미지를 넣으면 바로 표시됩니다.
-
 | 라이브러리 | 재생 화면 | 전체 가사 | 설정 |
 | :---: | :---: | :---: | :---: |
 | ![Library](docs/screenshots/library.png) | ![Now Playing](docs/screenshots/now_playing.png) | ![Lyrics](docs/screenshots/lyrics.png) | ![Settings](docs/screenshots/settings.png) |
